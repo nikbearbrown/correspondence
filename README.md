@@ -2,7 +2,7 @@
 
 A portable Agent Skill for educators, managers, researchers, recruiters and anyone who deals with more people than they can reliably remember.
 
-The goal is to make your AI agent a private memory aid, not a replacement for your relationships. Before you respond, it can help you remember how you know the sender, pronounce their name, understand what they want now, and see the last commitment you made.
+The goal is to make your AI agent a private memory aid, not a replacement for your relationships. Before you respond, it can help you remember how you know the sender, spell and pronounce their name correctly, understand what they want now, and see the last commitment you made.
 
 ## Install
 
@@ -27,6 +27,10 @@ No scripts, credentials, API fees or additional dependencies are needed by the s
 - "I have a meeting shortly. Brief me privately on the participants from our earlier conversations and flag anybody you cannot identify reliably."
 - "Use this skill whenever you help me with correspondence, but keep the private notes out of the outgoing email."
 - "Use only the message I pasted. Don't search my mail or contacts."
+
+## Job searches
+
+Before replying to an interviewer, recruiter, hiring manager or research supervisor, check the exact spelling and preferred form of their name and review your previous exchanges. For example, Nik and Nick are not interchangeable. Use the skill with [AI Jobs](https://github.com/nikbearbrown/ai-jobs) to prepare thoughtful correspondence and interview greetings. Keep the private notes separate from what is sent.
 
 ## Privacy and evidence
 
